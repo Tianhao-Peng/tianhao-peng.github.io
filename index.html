@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tianhao Peng’s research on reasoning dynamics and embodied intelligence.">
+  <meta name="description" content="Tianhao Peng’s research on LLM reasoning and embodied collective intelligence.">
   <link rel="canonical" href="https://tianhao-peng.github.io/">
   <title>Tianhao Peng</title>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
   <script src="site.js" defer></script>
-  <script src="research.js" defer></script>
+  <script src="research.js?v=2" defer></script>
   <script src="vendor/d3-array.min.js" defer></script>
   <script src="vendor/d3-geo.min.js" defer></script>
   <script src="collaboration-land.js" defer></script>
@@ -49,21 +49,21 @@
         <h2 id="about-title" class="visually-hidden">About</h2>
         <p>I am a Research Fellow in the College of Computing and Data Science (CCDS) at Nanyang Technological University, Singapore. My postdoctoral supervisor is Professor <a href="https://dr.ntu.edu.sg/entities/person/Tao-Dacheng">Dacheng Tao</a>. I received both my bachelor’s degree and my PhD from Beihang University, where Professor <a href="https://iai.buaa.edu.cn/info/1131/1972.htm">Wenjun Wu</a> was my doctoral advisor. I also work with the <a href="https://admirelab.github.io/">ADMIRE Group</a>.</p>
 
-        <p>My current research focuses on <mark class="about-research-focus">Reasoning Dynamics</mark> and <mark class="about-research-focus">Embodied Intelligence</mark>. My earlier work includes graph data mining and intelligent education.</p>
+        <p>My current research focuses on <mark class="about-research-focus">LLM Reasoning</mark> and <mark class="about-research-focus">Embodied Collective Intelligence</mark>. My earlier work includes graph data mining and intelligent education.</p>
       </section>
 
       <section class="section" id="research" aria-labelledby="research-title">
         <h2 id="research-title">Research</h2>
-        <p class="research-intro">I study how reasoning changes as information becomes available, from intermediate states in foundation models to decisions and actions in the physical world.</p>
+        <p class="research-intro">I study how reasoning supports decisions, from the internal processes of large language models to coordinated action in heterogeneous robot teams.</p>
 
         <figure class="research-figure" aria-labelledby="research-figure-caption">
-          <figcaption class="visually-hidden" id="research-figure-caption">Reasoning Dynamics provides the theoretical foundation for studying how embodied agents reason and act in the physical world.</figcaption>
+          <figcaption class="visually-hidden" id="research-figure-caption">LLM Reasoning provides the foundation for studying collective reasoning and coordinated action in heterogeneous robot teams.</figcaption>
 
           <section class="research-direction research-foundation" id="research-reasoning" aria-labelledby="research-reasoning-title">
             <div class="research-direction-copy">
               <p class="research-level">Theoretical foundation</p>
-              <h3 id="research-reasoning-title">Reasoning Dynamics</h3>
-              <p>Denoising in a diffusion language model gives me a sequence of intermediate states to examine. I want to understand when the model has enough information to answer, where errors arise, and when another step can help.</p>
+              <h3 id="research-reasoning-title">LLM Reasoning</h3>
+              <p>I study how large language models reason, learn from feedback, and decide when further computation is useful. My goal is to understand the processes behind their answers and use that understanding to build more reliable and efficient reasoning methods.</p>
             </div>
             <figure class="research-direction-figure" data-animation="reasoning">
               <div class="research-animation">
@@ -71,7 +71,7 @@
                 <canvas width="1260" height="360" aria-hidden="true" hidden></canvas>
               </div>
               <div class="research-animation-controls" hidden>
-                <button type="button" class="research-playback" aria-label="Play animation for reasoning dynamics">Play animation</button>
+                <button type="button" class="research-playback" aria-label="Play animation for LLM reasoning">Play animation</button>
               </div>
             </figure>
           </section>
@@ -80,8 +80,8 @@
 
           <section class="research-direction research-embodied" id="research-embodied" aria-labelledby="research-embodied-title">
             <div class="research-direction-copy">
-              <h3 id="research-embodied-title">Embodied Intelligence</h3>
-              <p>I study how embodied agents reason about the physical world and turn observations into actions. My goal is to enable heterogeneous robots, including wheeled unmanned ground vehicles, quadrupeds, drones, and robotic arms, to reason from local observations and coordinate their actions in changing environments.</p>
+              <h3 id="research-embodied-title">Embodied Collective Intelligence</h3>
+              <p>I study collective reasoning and decision-making in teams of heterogeneous robots, including wheeled unmanned ground vehicles, quadrupeds, drones, and robotic arms. My goal is to help robots combine partial observations and complementary capabilities to form joint plans and adapt together as their environment changes.</p>
             </div>
             <figure class="research-direction-figure" data-animation="coordination">
               <p class="research-plan-label">Joint plan</p>
@@ -103,15 +103,16 @@
       <section class="section" id="news" aria-labelledby="news-title">
         <h2 id="news-title">News &amp; updates</h2>
         <ul class="news-list">
+          <li><time datetime="2026-12">[Dec 2026]</time> <a href="#daser-poker">DASER-Poker</a> and <a href="#plasticity-preserving-kl">Toward Plasticity-Preserving KL Regularization</a> have been accepted to AAAI 2027.</li>
           <li><time datetime="2026-10">[Oct 2026]</time> <a href="https://aclanthology.org/2026.emnlp-main.1169/">MM-BrowseComp</a> appeared in the main proceedings of EMNLP 2026.</li>
           <li><time datetime="2026-10">[Oct 2026]</time> <a href="https://aclanthology.org/2026.findings-emnlp.1566/">Skill-Guided Continuation Distillation for GUI Agents</a> appeared in Findings of EMNLP 2026.</li>
           <li><time datetime="2026-10-18">[Oct 2026]</time> <a href="https://arxiv.org/abs/2610.26959">Dynamic System Inspired Continuous LLM</a> was posted on arXiv (ADMIRE group publication).</li>
           <li><time datetime="2026-10-14">[Oct 2026]</time> <a href="https://arxiv.org/abs/2610.19380">Learning What to Keep</a> was posted on arXiv.</li>
-          <li><time datetime="2026-09-26">[Sep 2026]</time> <a href="https://arxiv.org/abs/2609.32862">RoboFoundry</a> was posted on arXiv (ADMIRE group publication).</li>
         </ul>
         <details class="news-archive">
           <summary><span class="news-more">Show more</span><span class="news-less">Show less</span></summary>
           <ul class="news-list">
+            <li><time datetime="2026-09-26">[Sep 2026]</time> <a href="https://arxiv.org/abs/2609.32862">RoboFoundry</a> was posted on arXiv (ADMIRE group publication).</li>
             <li><time datetime="2026-09-16">[Sep 2026]</time> <a href="https://arxiv.org/abs/2609.18520">AeroWeaver</a> was posted on arXiv (ADMIRE group publication).</li>
             <li><time datetime="2026-09-07">[Sep 2026]</time> <a href="https://arxiv.org/abs/2609.07051">TrojanWorld</a> was posted on arXiv.</li>
             <li><time datetime="2026-08-03">[Aug 2026]</time> <a href="https://arxiv.org/abs/2608.01743">Toward Plasticity-Preserving KL Regularization</a> was posted on arXiv.</li>
@@ -167,7 +168,7 @@
         <div class="publication-controls" hidden>
           <div class="filters" role="group" aria-label="Filter selected work by topic">
             <button type="button" data-filter="all" aria-pressed="true">Selected Papers</button>
-            <button type="button" data-filter="reasoning" aria-pressed="false">Reasoning Dynamics</button>
+            <button type="button" data-filter="reasoning" aria-pressed="false">LLM Reasoning</button>
             <button type="button" data-filter="agents" aria-pressed="false">Multi-Agent Systems</button>
             <button type="button" data-filter="education" aria-pressed="false">Intelligent Education</button>
           </div>
@@ -182,6 +183,23 @@
         <ul class="paper-list">
           <li class="paper-group" id="author-publications" hidden><h3>Tianhao Peng’s Publications</h3></li>
           <li class="paper-group" id="admire-publications" hidden><h3>ADMIRE Group Publications</h3></li>
+          <li class="paper" id="plasticity-preserving-kl" data-topic="reasoning" data-venue-priority="a" data-corresponding-author>
+            <div class="paper-image"><img src="images/plasticity-preserving-kl.webp" alt="Comparison of KL constraints on correctness and conditional response distributions" width="507" height="194" loading="lazy"></div>
+            <article>
+              <h3><a href="https://arxiv.org/abs/2608.01743">Toward Plasticity-Preserving KL Regularization for Capability Retention in LLM Reinforcement Learning</a></h3>
+              <p class="authors">Li Wang, Xiaodong Lu, Xiaohan Wang, Jiajun Chai, Wei Lin, <strong>Tianhao Peng</strong> <span class="corresponding-author">(co-corresponding author)</span>, Guojun Yin <span class="corresponding-author">(co-corresponding author)</span></p>
+              <p class="paper-links"><strong>AAAI 2027 · Accepted</strong><a href="https://arxiv.org/abs/2608.01743">arXiv</a></p>
+            </article>
+          </li>
+          <li class="paper" id="daser-poker" data-topic="reasoning" data-venue-priority="a" hidden>
+            <div class="paper-image"><img class="paper-submission" src="images/daser-poker-submission.png" alt="DASER-Poker title and author list from the OpenReview submission page" width="910" height="1124" loading="lazy"></div>
+            <article>
+              <h3><a href="https://openreview.net/forum?id=4dpOR4FJBA">DASER-Poker: GTO-Referenced Weakness Discovery and Opponent-Specific Exploitation via Value-Verified LLM Reflection</a></h3>
+              <p class="authors">Xingchuang Liao, Xiangdong Wu, <strong>Tianhao Peng</strong>, et al.</p>
+              <p class="paper-topic">2027 · LLM Reasoning</p>
+              <p class="paper-links"><strong>AAAI 2027 · Accepted</strong><a href="https://openreview.net/forum?id=4dpOR4FJBA">OpenReview</a></p>
+            </article>
+          </li>
           <li class="paper" id="r2gcurl" data-topic="education" data-lead-author data-venue-priority="a">
             <div class="paper-image"><img src="images/r2gcurl.png" alt="" loading="lazy"></div>
             <article>
@@ -196,7 +214,7 @@
             <article>
               <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/4dbb159f2c68b359b3b6ed7dd039481c-Abstract-Datasets_and_Benchmarks_Track.html">MVU-Eval: Towards Multi-Video Understanding Evaluation for Multimodal LLMs</a></h3>
               <p class="authors"><strong>Tianhao Peng</strong>*, Haochen Wang*, Yuanxing Zhang*, et al.</p>
-              <p class="paper-topic">2025 · Reasoning Dynamics</p>
+              <p class="paper-topic">2025 · LLM Reasoning</p>
               <p class="paper-links"><strong>NeurIPS 2025 · Datasets &amp; Benchmarks</strong><a href="https://arxiv.org/abs/2511.07250">arXiv</a><a href="https://github.com/NJU-LINK/MVU-Eval">Code &amp; data</a></p>
             </article>
           </li>
@@ -321,7 +339,7 @@
             <article>
               <h3><a href="https://www.nature.com/articles/s44387-025-00029-3">Pre-trained molecular language models with random functional group masking</a></h3>
               <p class="authors"><strong>Tianhao Peng</strong>*, Yuchen Li, Xuhong Li, Jiang Bian, Zeke Xie, Ning Sui, Shahid Mumtaz, Yanwu Xu, Linghe Kong, Haoyi Xiong*</p>
-              <p class="paper-topic">2025 · Reasoning Dynamics</p>
+              <p class="paper-topic">2025 · LLM Reasoning</p>
               <p class="paper-links"><a href="https://arxiv.org/abs/2411.01401">arXiv</a><a href="https://www.nature.com/articles/s44387-025-00029-3">Journal version</a></p>
             </article>
           </li>
@@ -338,7 +356,7 @@
             <article>
               <h3><a href="https://arxiv.org/abs/2507.06203">A Survey on Latent Reasoning</a></h3>
               <p class="authors">Rui-Jie Zhu*, <strong>Tianhao Peng</strong>*, Tianhao Cheng*, Xingwei Qu*, et al.</p>
-              <p class="paper-topic">2025 · Reasoning Dynamics</p>
+              <p class="paper-topic">2025 · LLM Reasoning</p>
               <p class="paper-links"><strong>arXiv preprint</strong><a href="https://github.com/multimodal-art-projection/LatentCoT-Horizon">Reading list</a></p>
             </article>
           </li>
@@ -364,14 +382,6 @@
               <h3><a href="https://arxiv.org/abs/2610.26959">Dynamic System Inspired Continuous Large Language Model for AI4Science Tasks</a></h3>
               <p class="authors">Zhaoxin Fan, Zheng Zhu, Yuqing Ma, Faguo Wu, Jian Yang, Wenjun Wu</p>
               <p class="paper-links"><strong>arXiv 2026</strong> · ADMIRE group publication</p>
-            </article>
-          </li>
-          <li class="paper" id="plasticity-preserving-kl" data-topic="reasoning" data-venue-priority="preprint" data-corresponding-author>
-            <div class="paper-image"><img src="images/plasticity-preserving-kl.webp" alt="Comparison of KL constraints on correctness and conditional response distributions" width="507" height="194" loading="lazy"></div>
-            <article>
-              <h3><a href="https://arxiv.org/abs/2608.01743">Toward Plasticity-Preserving KL Regularization for Capability Retention in LLM Reinforcement Learning</a></h3>
-              <p class="authors">Li Wang, …, <strong>Tianhao Peng</strong> <span class="corresponding-author">(corresponding author)</span>, et al.</p>
-              <p class="paper-links"><strong>arXiv 2026</strong></p>
             </article>
           </li>
           <li class="paper" id="learning-to-adapt-sft" data-topic="reasoning" data-venue-priority="preprint" data-corresponding-author>

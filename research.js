@@ -318,7 +318,7 @@ function enableResearchAnimation(figure) {
   const image = artwork.querySelector("img");
   const label = figure.querySelector(".research-plan-label");
   const isReasoning = figure.dataset.animation === "reasoning";
-  const name = isReasoning ? "reasoning dynamics" : "robot coordination";
+  const name = isReasoning ? "LLM reasoning" : "robot coordination";
   const duration = isReasoning ? reasoningDuration : robotDuration;
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let frame = null;
