@@ -14,7 +14,8 @@ const papersByVenue = [...papers].sort((left, right) =>
 );
 
 function isInAll(paper) {
-  return paper.hasAttribute("data-lead-author") || paper.hasAttribute("data-corresponding-author");
+  return !paper.hasAttribute("data-exclude-from-selected") &&
+    (paper.hasAttribute("data-lead-author") || paper.hasAttribute("data-corresponding-author"));
 }
 
 function filterPapers(topic, agentType = "all") {
